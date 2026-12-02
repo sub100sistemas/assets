@@ -1,0 +1,1 @@
+Array.isArray(atributosOrdem)||(atributosOrdem=[atributosOrdem]),Array.isArray(atributosJson)||(atributosJson=[atributosJson]),atributosJson.sort(function(r,o){return 1==r.order?1:1==o.order?-1:(r.order||99)-(o.order||99)});
