@@ -1,0 +1,405 @@
+#acompanhe-lista{
+ padding-top: 19px;
+}
+
+#acompanhe-lista .box-acompanhe{
+margin-top: 35px;
+}
+
+#acompanhe-lista .box-acompanhe h2{
+
+}
+
+#acompanhe-lista .box-imagem {
+	height: 334px;
+	margin-bottom: 15px;
+	/*padding-top: 15px;*/
+	border: 1px solid #dddddd;
+	background: url("/images/acompanhe.png") center 105px no-repeat  #f5f5f5;;
+}
+
+#acompanhe-lista .box-acompanhe .logo{
+	/*height: 133px;*/
+	/*background-repeat: no-repeat;*/
+	/*background-position: center;*/
+	/*margin: 0;*/
+	/*background-size:contain;*/
+	/*margin-bottom: 15px;*/
+	background-origin: padding-box !important;
+	background-position: center center !important;
+	background-repeat: no-repeat !important;
+	background-size: cover !important;
+	height: 133px;
+	margin: 0;
+	width: 100%;
+	border-top: 1px solid #ddd;
+	border-left: 1px solid #ddd;
+	border-right: 1px solid #ddd;
+	border-radius: 0;
+}
+
+#acompanhe-lista .box-acompanhe .foto{
+	height: 199px;
+	background-repeat: no-repeat;
+	background-position: center;
+	margin: 0;
+	background-size: cover;
+
+}
+
+#acompanhe-lista .box-acompanhe .entrega{
+	position: absolute;
+	width: 89%;
+	line-height: 30px;
+	text-align: center;
+	color: #ffffff;
+	background-color: rgba(163, 6, 6, 0.49);
+	bottom: 83px;
+	margin: 0;
+}
+
+#acompanhe-lista .box-acompanhe a {
+	color: #666666;
+}
+
+#acompanhe-lista .box-acompanhe .title{
+/*text-align: center;*/
+	line-height: 16px;
+	height: 35px;
+	margin-bottom: 5px;
+}
+
+#acompanhe-lista .box-acompanhe .title span{
+display: block;
+/*text-align: center;*/
+}
+
+#acompanhe-lista .box-acompanhe .title strong{
+	/*text-align: center;*/
+	font-weight: bold;
+	font-size: 18px;
+}
+
+
+#acompanhe-lista .box-acompanhe .text{
+	/*text-align: center;*/
+	line-height: 16px;
+}
+
+#acompanhe-lista .box-acompanhe .text span{
+display: block;
+}
+
+.details_footer{
+
+}
+
+#acompanhe .details_footer ul{
+	list-style: none;
+} 
+
+
+#acompanhe .details_footer ul li{
+	text-align: center;
+	vertical-align: top;
+	display: inline-block;
+}
+
+
+#acompanhe .details_footer ul li a{
+	
+}
+
+#acompanhe .details_footer ul li .img{
+	height: 75px;
+background-repeat: no-repeat;
+background-position: center;
+}
+
+#acompanhe .details_footer ul li .title{
+	
+}
+
+#acompanhe .details_footer ul li .title strong {
+	font-weight: bold;
+	font-size: 15px;
+	
+}
+
+#acompanhe .details_footer ul .text{
+	
+}
+
+#acompanhe .details_footer ul{
+	
+}
+
+#acompanhe .details_footer ul{
+	
+}
+
+.title{
+
+}
+
+#acompanhe .details_body{
+	margin-bottom: 10px;
+}
+
+#acompanhe .details_body .box .endereco{
+margin-bottom: 25px;
+}
+
+#acompanhe .details_body ul{
+display: table;
+	background: #f1f1f1;
+	padding: 30px;
+	margin-left: 15px;
+	width: 97%;
+}
+
+#acompanhe .details_body ul li{
+width: auto;
+text-align: center;
+display: table-cell;
+    border-right: solid 1px #d1d1d1;
+}
+
+#acompanhe .details_body ul li:last-child{
+	border-right: none;
+}
+
+#acompanhe .details_body ul li b {
+margin-bottom: 5px;
+}
+
+#acompanhe .details_body ul li div {
+font-size: 14px;
+font-weight: bold;
+text-align: center;
+margin-top: 10px;
+}
+
+#acompanhe .lista-arquivos{
+ list-style: none;
+ padding-left: 0px;
+ margin-left: 0px;
+}
+
+#acompanhe .lista-arquivos li{
+background: #eee;
+margin-bottom: 4px;
+padding: 4px 12px;
+}
+
+#acompanhe .lista-arquivos li a{
+background-repeat: no-repeat; 
+background-position: center left;
+padding: 10px 10px 10px 40px;
+color: #222;
+display: block;
+}
+
+#acompanhe .lista-arquivos li a strong{
+font-weight: bold;
+}
+
+#acompanhe .lista-arquivos li a span{
+
+}
+
+#acompanhe .map .infoWindow .img {
+    width: 100px;
+    height: 75px;
+    background: #CCC no-repeat center center;
+    margin: 0 20px 0 0;
+    display: block;
+    float: left;
+    border: 3px solid #CCC;
+    overflow: hidden;
+}
+
+
+#acompanhe .map .infoWindow {
+    width: 400px;
+    font-size: 12px;
+    line-height: 16px;
+    overflow: hidden;
+}
+
+
+
+
+/* #Detalhes
+================================================== */
+
+	/* Acompanhe sua obra */
+	#acompanhe {  }
+
+	#acompanhe #container_galeria_etapa .descricao_etapa { margin:0 0 10px; padding:10px; background:#F5F5F5 }
+	#acompanhe #container_galeria_etapa .empty { background-color:#F5F5F5; min-height:40px; padding:100px 0; text-align:center; }
+	
+	#acompanhe .etapas { margin-bottom:30px; display: table;}	
+	#acompanhe .etapas .grupos { display:block; position: relative; border:1px solid #CCC; height: 20px; padding: 5px 10px; background:url(/images/arrow_down.png) no-repeat 200px 13px; cursor:pointer; margin-bottom: 10px }
+	#acompanhe .etapas .grupos p { font-weight:bold; font-size:12px; color:#444 }
+	#acompanhe .etapas .grupos ul { display:none; background:#FFF; border:1px solid #CCC; width:100%; position:absolute; top:30px; left:-1px; z-index:1000 }
+	#acompanhe .etapas .grupos ul li { border-bottom:1px solid #CCC; display:block; margin:0 ; width: 100%;}
+	#acompanhe .etapas .grupos ul li:last-child { border:none }
+	#acompanhe .etapas .grupos ul li a { padding:5px 10px; text-decoration:none; color:#444; display:block; font-size:12px; background:#F5F5F5 }
+	#acompanhe .etapas .grupos ul li a:hover { background:#D5D5D5; color:#F60 }
+
+	#acompanhe .etapas #holder-lista-etapas {   height:100%; background:#f5f5f5; list-style: none; z-index: 0 }
+    #acompanhe .etapas #lista-etapas    { list-style: none; display: block; padding-left: 0px; }
+	#acompanhe .etapas #lista-etapas li { float:left; width:100%; padding:10px; background:#F5F5F5; margin:0; border-bottom:1px solid #CCC; cursor:pointer; list-style: none; min-height: 89px; }
+	#acompanhe .etapas #lista-etapas li .img{ width: 50px; float:left; width: 100px; }
+	#acompanhe .etapas #lista-etapas li span { 
+	font-size: 13px;
+	position: relative;
+	padding-bottom: 5px;
+	display: block;
+	line-height: 12px;
+	float: right;
+	width: 89%;
+	margin-top: 11px;
+	z-index: 0;
+	}
+	#acompanhe .etapas #lista-etapas li:hover { background-color:#EEE }
+
+	#acompanhe .qtdfotos{
+    float: left !important;
+    width: 9% !important;
+    position: absolute !important;
+    text-align: right !important;
+    margin-top: 51px !important;
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px !important;
+    opacity: 8.7;
+	}
+
+    #acompanhe .qtdfotos i{
+	font-size: 18px;
+    margin-right: 3px;
+    margin-left: 3px;
+	}
+
+
+	#acompanhe .etapas #lista-etapas li .holder-porcentagem { 
+
+	float: right;
+	width: 89%;
+	background: #BBB;
+	height: 20px;
+	position: relative;
+	margin-left: 0px;
+	z-index: 0;
+	}
+
+	#acompanhe .etapas #lista-etapas li .porcentagem { position:absolute; top:0; left:0; height:100%; z-index:100; background:#F90 }
+	#acompanhe .etapas #lista-etapas li .valor_porcentagem { position:absolute; color:#FFF; z-index:200; left:47%; font-size:12px; font-weight:bold }
+	#acompanhe .etapas #lista-etapas li.ativo { background:#DDD }
+	#acompanhe .etapas #lista-etapas li.ativo .holder-porcentagem { background:#999 }
+	#acompanhe .etapas #lista-etapas li.ativo .porcentagem { background:#F60 }
+	
+	#acompanhe .etapas .page_control { float:left; margin-top:3px; width:100%; min-height:50px; position:relative; text-align:center }
+	#acompanhe .etapas .page { display:inline-block; text-indent:-9999px; width:20px; height:30px; background: #FFF url(/images/pages.png) no-repeat 0 0; }
+	#acompanhe .etapas .page:hover { background-position:-20px 0; }
+	#acompanhe .etapas .page.active { background-position:-40px 0; }
+
+
+.mais-destaques .box-mais-destaques {
+	margin-bottom: 10px;
+}
+
+
+#acompanhe .box-album-etapa {
+    display: block;
+    width: 100%;
+    /*margin-top: 86px;*/
+     
+    z-index: 3;
+    height: 0px;
+    overflow-y:hidden;
+}
+
+
+
+@media (max-width: 544px) { 
+#acompanhe .details_body ul li {
+    width: auto;
+    text-align: left;
+        display: inline-block;
+    border-right: solid 1px #d1d1d1;
+    width: 50%;
+}
+
+#acompanhe .details_body ul li b {
+    margin-bottom: 5px;
+}
+
+ #acompanhe .details_body ul li div {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+    /* margin-top: 10px; */
+    margin-bottom: 18px;
+}
+
+.backbutton{
+	display: none;
+}
+.detalhes-imoveis .slider-for, .institucional-page .slider-for {
+    border: 1px solid #ddd;
+    padding: 10px 0;
+    background: #f3f3f3;
+    height: auto;
+    min-height: auto;
+}
+#acompanhe .swPage{
+	width: 100% !important;
+}
+#acompanhe .etapas {
+    margin-bottom: 30px;
+    display: block;
+}
+#acompanhe .etapas #lista-etapas li {
+text-align: center;
+}
+
+#acompanhe .etapas #lista-etapas li .img {
+float: initial;
+}
+#acompanhe .etapas #lista-etapas li span{
+	width: auto;
+	float: initial;
+}
+#acompanhe .etapas #lista-etapas li .holder-porcentagem{
+	width: initial;
+	float: initial;
+}
+#acompanhe .qtdfotos{
+	width: 56% !important;
+}
+
+}
+
+/* Medium devices (tablets, 768px and up)*/
+@media (max-width: 768px) { 
+
+
+
+
+} 
+
+/* Large devices (desktops, 992px and up) */
+@media (max-width: 992px) { 
+
+
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (max-width:  1200px) { 
+
+
+}
+
